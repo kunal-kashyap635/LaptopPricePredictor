@@ -19,7 +19,7 @@ Built using **Python, Scikit-learn, XGBoost, Optuna, and Streamlit**
 ---
 
 ## 🗂️ Project Structure
-
+```
 LaptopPricePred/
 │
 ├── data/                          # Dataset
@@ -32,7 +32,7 @@ LaptopPricePred/
 ├── requirements.txt               # Dependencies
 ├── README.md                      # Documentation
 └── .gitignore
-
+```
 ---
 
 ## 📊 Dataset Features
